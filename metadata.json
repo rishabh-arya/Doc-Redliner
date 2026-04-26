@@ -1,0 +1,5 @@
+{
+  "name": "Doc Redliner",
+  "description": "A document redlining tool for comparing original and modified files with AI summaries and PDF/DOCX upload support.",
+  "requestFramePermissions": []
+}
